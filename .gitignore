@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# build output
+dist/
+build/
+
+# exports
+exports/
+out/
+
+# test / tooling artifacts
+.playwright-mcp/
+.pytest_cache/
+.ruff_cache/
+
+# env & secrets
+.env
+*.local
+
+# editor
+.idea/
+.vscode/
